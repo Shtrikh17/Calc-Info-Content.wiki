@@ -1,3 +1,5 @@
+0. Handle unique gradations in Shannon's method
+
 1. Command-line interface for commands;
 
 2. Graphical interface;
